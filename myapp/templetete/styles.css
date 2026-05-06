@@ -1,0 +1,67 @@
+body {
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* Form Container */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Input Fields */
+input {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    width: 320px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    padding: 10px 18px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Message Text */
+p {
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Student List */
+ul {
+    margin-top: 15px;
+    padding-left: 20px;
+    width: 350px;
+}
+
+li {
+    background: #ffffff;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
